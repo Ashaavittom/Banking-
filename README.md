@@ -1,5 +1,6 @@
 # Banking
 # 🏦 Bank Account Management System (Python)
+A simple Python Bank Account Management System using OOP concepts. Features include user login authentication, deposit, withdrawal, balance enquiry, and account blocking after three failed login attempts.
 
 This is a simple **Bank Account Management System** developed using Python. The project demonstrates Object-Oriented Programming (OOP) concepts through a `BankAccount` class.
 
